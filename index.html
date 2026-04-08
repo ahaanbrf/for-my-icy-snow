@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>meleğim için ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #000428, #004e92);
+            text-align: center;
+            color: white;
+        }
+
+        h1 {
+            margin-top: 150px;
+            font-size: 50px;
+            text-shadow: 0 0 20px pink;
+        }
+
+        p {
+            font-size: 22px;
+            width: 60%;
+            margin: auto;
+            line-height: 1.6;
+            text-shadow: 0 0 10px white;
+        }
+
+        audio {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1> benim buzlu karım ❄️❤️</h1>
+
+    <p>
+        Senin için bu küçük dünyayı yaptım… 💖<br><br>
+        Düşen her kar tanesi kalbimden bir parça taşıyor.<br>
+        Hayat bizi nereye götürürse götürsün, sen benim için her zaman özel kalacaksın ❤️
+    </p>
+
+
+    <p>
+        Seni çok özlüyorum, sen benim dünyamsın. Sensiz yaşayamam. Kendimi iyi hissetmiyorum. ❤️ <br><br>
+
+       Sen benim nefesimsin, hayatımsın, benim acımasız kedimsin. <br>
+
+Seninle konuşmak istiyorum. Seninle konuşmadan uyuyamıyorum. Sen benim huzurumsun. <br>
+
+Hayatım hakkında lütfen benimle konuşun.
+    </p>
+
+    
+
+    <!-- Snowfall Script -->
+    <script>
+        for (let i = 0; i < 70; i++) {
+            let snow = document.createElement("div");
+            snow.innerHTML = "❄";
+            snow.style.position = "fixed";
+            snow.style.top = "-10px";
+            snow.style.left = Math.random() * window.innerWidth + "px";
+            snow.style.fontSize = Math.random() * 20 + 10 + "px";
+            snow.style.opacity = Math.random();
+            snow.style.animation = `fall ${Math.random() * 5 + 5}s linear infinite`;
+            document.body.appendChild(snow);
+        }
+
+        let style = document.createElement('style');
+        style.innerHTML = `
+        @keyframes fall {
+            to {
+                transform: translateY(100vh);
+            }
+        }`;
+        document.head.appendChild(style);
+    </script>
+
+</body>
+</html>
